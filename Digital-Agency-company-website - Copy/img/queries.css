@@ -1,0 +1,8 @@
+/********************************/
+/* BELOW 1344PX (Smaller desktops) */
+/********************************/
+@media (max-width: 84em) {
+  .hero {
+    max-width: 120rem;
+  }
+}
